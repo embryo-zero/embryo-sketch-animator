@@ -48,7 +48,7 @@ Pencil2D::Pencil2D(int& argc, char** argv) :
     setOrganizationName("Pencil2D");
     setOrganizationDomain("pencil2d.org");
     setApplicationName("Pencil2D");
-    setApplicationDisplayName("Pencil2D");
+    setApplicationDisplayName("Embryo Sketch Animator");  // Embryo-Zero 2026-11-17 (based on Pencil2D)
 
     // Set application version
     setApplicationVersion(APP_VERSION);
